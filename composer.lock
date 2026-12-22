@@ -143,16 +143,16 @@
     "packages-dev": [
         {
             "name": "colinodell/json5",
-            "version": "v3.0.0",
+            "version": "v3.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/colinodell/json5.git",
-                "reference": "5724d21bc5c910c2560af1b8915f0cc0163579c8"
+                "reference": "18845fb9fec14f03c77cd9cba41020cadcda5aa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/colinodell/json5/zipball/5724d21bc5c910c2560af1b8915f0cc0163579c8",
-                "reference": "5724d21bc5c910c2560af1b8915f0cc0163579c8",
+                "url": "https://api.github.com/repos/colinodell/json5/zipball/18845fb9fec14f03c77cd9cba41020cadcda5aa9",
+                "reference": "18845fb9fec14f03c77cd9cba41020cadcda5aa9",
                 "shasum": ""
             },
             "require": {
@@ -162,11 +162,11 @@
             },
             "require-dev": {
                 "mikehaertl/php-shellcommand": "^1.7.0",
-                "phpstan/phpstan": "^1.10.57",
+                "phpstan/phpstan": "^2.0",
                 "scrutinizer/ocular": "^1.9",
                 "squizlabs/php_codesniffer": "^3.8.1",
-                "symfony/finder": "^6.0|^7.0",
-                "symfony/phpunit-bridge": "^7.0.3"
+                "symfony/finder": "^6.0|^7.0|^8.0",
+                "symfony/phpunit-bridge": "^7.0.3|^8.0"
             },
             "bin": [
                 "bin/json5"
@@ -207,7 +207,7 @@
             ],
             "support": {
                 "issues": "https://github.com/colinodell/json5/issues",
-                "source": "https://github.com/colinodell/json5/tree/v3.0.0"
+                "source": "https://github.com/colinodell/json5/tree/v3.1.1"
             },
             "funding": [
                 {
@@ -227,7 +227,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2024-02-09T13:06:12+00:00"
+            "time": "2026-12-12T17:23:47+00:00",
+            "published-time": "2026-12-12T17:24:12+00:00"
         },
         {
             "name": "composer/pcre",
@@ -4189,16 +4190,16 @@
         },
         {
             "name": "symfony/cache",
-            "version": "v8.1.1",
+            "version": "v8.1.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/cache.git",
-                "reference": "c14decc1b0755b1e8ab6babeef56e1880348e817"
+                "reference": "9955e25447bb1952be769edbd0915312343e0942"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/cache/zipball/c14decc1b0755b1e8ab6babeef56e1880348e817",
-                "reference": "c14decc1b0755b1e8ab6babeef56e1880348e817",
+                "url": "https://api.github.com/repos/symfony/cache/zipball/9955e25447bb1952be769edbd0915312343e0942",
+                "reference": "9955e25447bb1952be769edbd0915312343e0942",
                 "shasum": ""
             },
             "require": {
@@ -4207,7 +4208,7 @@
                 "psr/log": "^1.1|^2|^3",
                 "symfony/cache-contracts": "^3.6",
                 "symfony/service-contracts": "^2.5|^3",
-                "symfony/var-exporter": "^8.1"
+                "symfony/var-exporter": "^8.1.1"
             },
             "conflict": {
                 "ext-redis": "<6.1",
@@ -4219,7 +4220,7 @@
                 "symfony/cache-implementation": "1.1|2.0|3.0"
             },
             "require-dev": {
-                "cache/integration-tests": "dev-master",
+                "cache/integration-tests": "^1.0.3",
                 "doctrine/dbal": "^4.3",
                 "predis/predis": "^1.1|^2.0",
                 "psr/simple-cache": "^1.0|^2.0|^3.0",
@@ -4264,7 +4265,7 @@
                 "psr6"
             ],
             "support": {
-                "source": "https://github.com/symfony/cache/tree/v8.1.1"
+                "source": "https://github.com/symfony/cache/tree/v8.1.15"
             },
             "funding": [
                 {
@@ -4284,7 +4285,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-17T15:04:37+00:00"
+            "time": "2026-12-16T07:07:55+00:00",
+            "published-time": "2026-12-16T08:34:40+00:00"
         },
         {
             "name": "symfony/cache-contracts",
@@ -6250,5 +6252,5 @@
         "ext-openssl": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
